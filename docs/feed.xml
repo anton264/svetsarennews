@@ -4,11 +4,18 @@
         <description><![CDATA[RSS 2.0-flöde genererat från HSB BRF Svetsarens nyhetssida.]]></description>
         <link>https://www.hsb.se/stockholm/brf/svetsaren/nyheter/</link>
         <generator>svetsarennews (GitHub Actions)</generator>
-        <lastBuildDate>Wed, 09 Dec 2026 16:28:56 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 17:59:59 GMT</lastBuildDate>
         <atom:link href="feed.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 09 Dec 2026 16:28:56 GMT</pubDate>
+        <pubDate>Thu, 10 Dec 2026 17:59:59 GMT</pubDate>
         <language><![CDATA[sv-SE]]></language>
         <ttl>1440</ttl>
+        <item>
+            <title><![CDATA[Kallelse till informationsmöte för laddning av elbilar]]></title>
+            <description><![CDATA[Styrelsen bjuder in till ett informationsmöte om laddplatser för elbilar i föreningen. Här berättar vi om vad som har gjorts hittills och vad som händer framöver. Du får också chansen att ställa fr...]]></description>
+            <link>https://www.hsb.se/stockholm/brf/svetsaren/nyheter/kallelse-till-informationsmote-for-laddning-av-elbilar/</link>
+            <guid isPermaLink="false">https://www.hsb.se/stockholm/brf/svetsaren/nyheter/kallelse-till-informationsmote-for-laddning-av-elbilar/</guid>
+            <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Månadsbrev – November/December 2026]]></title>
             <description><![CDATA[Till oss alla som bor i Svetsaren så kommer här senaste nytt.]]></description>
